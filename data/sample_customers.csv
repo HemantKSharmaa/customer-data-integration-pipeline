@@ -1,0 +1,11 @@
+external_id,full_name,email,phone,signup_date,status,city,postal_code,country
+CUST-1001,Aarav Mehta,aarav.mehta@example.com,+91 9876543210,2025-01-15,active,Bengaluru,560001,India
+CUST-1002,priya nair,PRIYA.NAIR@EXAMPLE.COM,9845012345,14/02/2025,active,kochi,682001,india
+CUST-1003,Rohan Verma,rohan.verma@example.com,+91-91234-56789,25 Mar 2025,pending,Delhi,110001,India
+CUST-1001,Aarav Mehta,aarav.mehta@example.com,+91 9876543210,2025-01-15,active,Bengaluru,560001,India
+CUST-1004,,missing.name@example.com,+91 9000011111,2025-04-10,active,Mumbai,400001,India
+CUST-1005,Sneha Kapoor,not-an-email,+91 9888877777,2025/05/03,active,Pune,411001,India
+CUST-1006,Vikram Singh,vikram.singh@example.com,12345,99/99/2025,active,Jaipur,302001,India
+CUST-1007,Ananya Iyer,ananya.iyer@example.com,+91 9444011223,2025-06-20,vip,Chennai,600001,India
+CUST-1008,Kabir Joshi,kabir.joshi@example.com,+91 9811122233,"July 4, 2025",inactive,Mumbai,400002,India
+CUST-1009,Meera Desai,meera.desai@example.com,,2025-08-12,active,Ahmedabad,380001,India
