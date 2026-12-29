@@ -1,6 +1,6 @@
 # Customer Data Integration Pipeline
 
-A Python + MySQL ETL pipeline that ingests messy customer **CSV** and **JSON** exports (inconsistent date formats, duplicates, missing fields, bad formats), validates every field, loads clean data into a **normalised MySQL schema**, quarantines rejected rows, and generates a **plain-language error report** for each batch.
+A Python + MySQL ETL pipeline that ingests messy customer **CSV** and **JSON** exports (inconsistent date formats, duplicates, missing fields, bad formats), validates every field, loads clean data into a **normalised MySQL schema**, quarantines rejected rows, and generates a **plain-language error report** for each batch in dataset.
 
 ## Features
 
